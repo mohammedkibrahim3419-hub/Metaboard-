@@ -1,8 +1,9 @@
-const { initiateDeveloperControlledWalletsClient } = require('@circle-fin/developer-controlled-wallets');
+import { initiateDeveloperControlledWalletsClient } from '@circle-fin/developer-controlled-wallets';
+import http from 'http';
 
 const client = initiateDeveloperControlledWalletsClient({
   apiKey: 'TEST_API_KEY:a398ab9fb361638f576ba59ab5e5f4e0:ab9ed4b83e0ff615d04f3cbdac449c00',
-  entitySecret: '45f20da31ae532c18a9a5533bc128a88c8252f0059901e4be028abbb7d2b6fbb'
+  entitySecret: '45f20da31ae532c18a9a5533bc128a88c8252f0059901e4be028abb7d2b6fbb'
 });
 
 async function main() {
@@ -14,7 +15,6 @@ async function main() {
 
 main().catch(console.error);
 
-import http from 'http';
 const server = http.createServer((req, res) => {
   res.end('Kebs DeFi App running!');
 });
