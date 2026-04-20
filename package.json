@@ -1,9 +1,13 @@
 {
   "dependencies": {
+    "@circle-fin/adapter-viem-v2": "^1.8.2",
+    "@circle-fin/app-kit": "^1.3.0",
     "@circle-fin/developer-controlled-wallets": "^10.3.0",
     "@circle-fin/smart-contract-platform": "^10.3.0",
     "dotenv": "^17.4.2",
-    "solc": "^0.8.34"
+    "express": "^5.2.1",
+    "solc": "^0.8.34",
+    "viem": "^2.48.1"
   },
   "name": "home",
   "version": "1.0.0",
@@ -11,7 +15,7 @@
   "main": "balance.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node balance.js"
+    "start": "node app.js"
   },
   "keywords": [],
   "author": "",
