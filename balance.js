@@ -13,3 +13,9 @@ async function main() {
 }
 
 main().catch(console.error);
+
+import http from 'http';
+const server = http.createServer((req, res) => {
+  res.end('Kebs DeFi App running!');
+});
+server.listen(process.env.PORT || 3000);
