@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^10.3.0",
+    "@circle-fin/smart-contract-platform": "^10.3.0",
+    "dotenv": "^17.4.2",
+    "solc": "^0.8.34"
+  },
+  "name": "home",
+  "version": "1.0.0",
+  "description": "",
+  "main": "balance.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node balance.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
