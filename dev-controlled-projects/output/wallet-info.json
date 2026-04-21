@@ -1,0 +1,11 @@
+{
+  "id": "b3701c0c-154e-5e6c-bd6b-205c55546cd7",
+  "state": "LIVE",
+  "walletSetId": "c008dacd-19b3-5b2e-9649-13d07c648680",
+  "custodyType": "DEVELOPER",
+  "address": "0x2c7e2f580c65c4acc421d602c533c6d220e3483c",
+  "blockchain": "ARC-TESTNET",
+  "accountType": "EOA",
+  "updateDate": "2026-04-11T16:20:37Z",
+  "createDate": "2026-04-11T16:20:37Z"
+}

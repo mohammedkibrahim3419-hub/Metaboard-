@@ -1,0 +1,44 @@
+[
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLYhS53TUiRnVmsb82hP8HVVy1wq7NLS",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLgTgrRSPDR83FPEJNBnFocehkiMec4A",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLB8sVdCnHTKWhP7XCkQKMqcc8Xswwq3",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaM2mZqQxjftYYJCYmzdwt2dMPydnfwdA",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLfGeHj32AYTFSR34ecFNhhZYf2Pg7K6",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLi3pJqGm55K8pbgP2uhvdwLB5X1xcfm",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaL16gHsLrNzmR7S4CejcYqEUXnPS8XYe",
+    "state": "0",
+    "isStatePublished": false,
+    "isStateGenesis": true
+  }
+]

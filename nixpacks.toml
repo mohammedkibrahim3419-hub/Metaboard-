@@ -1,5 +1,0 @@
-[phases.setup]
-aptPkgs = ["libatomic1"]
-
-[variables]
-NODE_VERSION = "20.11.0"

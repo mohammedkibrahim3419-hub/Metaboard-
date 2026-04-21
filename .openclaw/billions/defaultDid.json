@@ -1,0 +1,37 @@
+[
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLYhS53TUiRnVmsb82hP8HVVy1wq7NLS",
+    "publicKeyHex": "0x041cdce2f1787163dc4007cfb34d670cfbaedcbb859e9ac7affdca831ff565dea43b37f3271c7547c552c5a32b05311ea5a49120cdcb974e5970a1a3f077ffe4da",
+    "isDefault": false
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLgTgrRSPDR83FPEJNBnFocehkiMec4A",
+    "publicKeyHex": "0x047e0a55fa80800f8bea917883bfa85bb39109e4646d7caaff8904700b8753b3307ac8f99124423c0b15b0db6561d8c9ca8dad801b6ae1d680c94655dd1a74f79d",
+    "isDefault": false
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLB8sVdCnHTKWhP7XCkQKMqcc8Xswwq3",
+    "publicKeyHex": "0x0468401cf17ec679e3179a9eefb2e3b4f85c4245f4128a802b39852ba9873f1ae8518db257e9cc5d78ea61ab43537d489a7ccf44351754ff20aeb3b1479b29b424",
+    "isDefault": false
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaM2mZqQxjftYYJCYmzdwt2dMPydnfwdA",
+    "publicKeyHex": "0x046ca2c1e9e0892a3f90b66ea5913434900288acf96e8e3778511b8f980f1c06baebdc24cc326a4be75f4413644a738685f5d75f83ff5acc994db3f40622258ed7",
+    "isDefault": false
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLfGeHj32AYTFSR34ecFNhhZYf2Pg7K6",
+    "publicKeyHex": "0x0402ec98fe6d94701c58408c2b1656d1175fc33d82b886c249d46ef0e8d52fe491316d255f958465efa7e762901d9c40a6862a27c23943930dcc9833fdc5d148dc",
+    "isDefault": false
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaLi3pJqGm55K8pbgP2uhvdwLB5X1xcfm",
+    "publicKeyHex": "0x04156c4aec6677ee01274df0f5ad9f4a23cdab232181ee186064cc4e09f54e8965c7cbbe0940b2fa829b92b83c71862384449b6dca8511755bc17b9eada955cf94",
+    "isDefault": false
+  },
+  {
+    "did": "did:iden3:billions:main:2VmAkXrihYaL16gHsLrNzmR7S4CejcYqEUXnPS8XYe",
+    "publicKeyHex": "0x04631ba390f223544d1b997309f813b5e9d88d54ef11a4fe50f9cdc88d6569412e1f2f3affb2c3e68613e4463dcf756059852d9b78c960e15a8d42c2cd8881fff4",
+    "isDefault": true
+  }
+]
