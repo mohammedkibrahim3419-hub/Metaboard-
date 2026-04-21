@@ -1,8 +1,5 @@
 [phases.setup]
 aptPkgs = ["libatomic1"]
 
-[phases.install]
-cmds = ["npm install"]
-
 [variables]
-NODE_VERSION = "18"
+NODE_VERSION = "20.11.0"
